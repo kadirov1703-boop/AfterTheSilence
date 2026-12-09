@@ -14,6 +14,7 @@ jobs:
       - name: Unpack project from zip
         run: |
           unzip -oq ATS_MainMenu_Unity6.zip
+          if [ -f "ATS_MainMenu_Unity6 (1).zip" ]; then unzip -oq "ATS_MainMenu_Unity6 (1).zip"; fi
           cp -r ATS/. .
           rm -rf ATS
 
